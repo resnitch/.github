@@ -7,4 +7,4 @@ Resnitch is a marketplace for Agent Skills, MCP servers and Claude Code plugins.
 
 **Links:** [resnitch.com](https://resnitch.com) · [API reference](https://api.resnitch.com/docs) · [support@resnitch.com](mailto:support@resnitch.com)
 
-**Security:** report a vulnerability privately to support@resnitch.com, not in a public issue.
+**Security:** report a vulnerability privately to security@resnitch.com, not in a public issue.
