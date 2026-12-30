@@ -6,7 +6,7 @@ This policy applies to every Resnitch repository that has no `SECURITY.md` of it
 
 Do not open an issue, pull request, or public discussion about a vulnerability.
 
-Report it privately by email to support@resnitch.com, or through GitHub's private vulnerability reporting on a public repository. Include:
+Report it privately by email to security@resnitch.com, or through GitHub's private vulnerability reporting on a public repository. Include:
 
 - The affected service, repository, or component
 - Steps to reproduce, or a proof of concept
